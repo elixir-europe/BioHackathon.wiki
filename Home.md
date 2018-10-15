@@ -6,7 +6,7 @@ Contributors: Please add you name and github user here if you are interestd in o
 * Leyla Garcia (ljgarcia)
 
 ## Profiles
-### Defining a profile for Journal
+### [Defining a profile for Journal](https://github.com/elixir-europe/BioHackathon/wiki/Defining-a-profile-for-Journal)
 
 ### Defining a profile for ScholarlyPublication
 
